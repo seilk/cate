@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-15T16:45:17.662Z",
+  "generatedAt": "2026-06-18T10:50:28.751Z",
   "skills": [
     {
       "id": "academic-research-skills/academic-paper",
@@ -12,8 +12,8 @@
         "ref": "main",
         "path": "academic-paper"
       },
-      "stars": 31685,
-      "updatedAt": "2026-06-15T05:54:12Z",
+      "stars": 32612,
+      "updatedAt": "2026-06-18T10:49:20Z",
       "provenance": "curated",
       "sourceId": "academic-research-skills"
     },
@@ -28,8 +28,8 @@
         "ref": "main",
         "path": "academic-paper-reviewer"
       },
-      "stars": 31685,
-      "updatedAt": "2026-06-15T05:54:12Z",
+      "stars": 32612,
+      "updatedAt": "2026-06-18T10:49:20Z",
       "provenance": "curated",
       "sourceId": "academic-research-skills"
     },
@@ -44,8 +44,8 @@
         "ref": "main",
         "path": "academic-pipeline"
       },
-      "stars": 31685,
-      "updatedAt": "2026-06-15T05:54:12Z",
+      "stars": 32612,
+      "updatedAt": "2026-06-18T10:49:20Z",
       "provenance": "curated",
       "sourceId": "academic-research-skills"
     },
@@ -60,8 +60,8 @@
         "ref": "main",
         "path": "deep-research"
       },
-      "stars": 31685,
-      "updatedAt": "2026-06-15T05:54:12Z",
+      "stars": 32612,
+      "updatedAt": "2026-06-18T10:49:20Z",
       "provenance": "curated",
       "sourceId": "academic-research-skills"
     },
@@ -76,8 +76,8 @@
         "ref": "main",
         "path": "skills/api-and-interface-design"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -92,8 +92,8 @@
         "ref": "main",
         "path": "skills/browser-testing-with-devtools"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -108,8 +108,8 @@
         "ref": "main",
         "path": "skills/ci-cd-and-automation"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -124,8 +124,8 @@
         "ref": "main",
         "path": "skills/code-review-and-quality"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -140,8 +140,8 @@
         "ref": "main",
         "path": "skills/code-simplification"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -156,8 +156,8 @@
         "ref": "main",
         "path": "skills/context-engineering"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -172,8 +172,8 @@
         "ref": "main",
         "path": "skills/debugging-and-error-recovery"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -188,8 +188,8 @@
         "ref": "main",
         "path": "skills/deprecation-and-migration"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -204,8 +204,8 @@
         "ref": "main",
         "path": "skills/documentation-and-adrs"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -220,8 +220,8 @@
         "ref": "main",
         "path": "skills/doubt-driven-development"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -236,8 +236,8 @@
         "ref": "main",
         "path": "skills/frontend-ui-engineering"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -252,8 +252,8 @@
         "ref": "main",
         "path": "skills/git-workflow-and-versioning"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -268,8 +268,8 @@
         "ref": "main",
         "path": "skills/idea-refine"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -284,8 +284,8 @@
         "ref": "main",
         "path": "skills/incremental-implementation"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -300,8 +300,8 @@
         "ref": "main",
         "path": "skills/interview-me"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -316,8 +316,8 @@
         "ref": "main",
         "path": "skills/observability-and-instrumentation"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -332,8 +332,8 @@
         "ref": "main",
         "path": "skills/performance-optimization"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -348,8 +348,8 @@
         "ref": "main",
         "path": "skills/planning-and-task-breakdown"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -364,8 +364,8 @@
         "ref": "main",
         "path": "skills/security-and-hardening"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -380,8 +380,8 @@
         "ref": "main",
         "path": "skills/shipping-and-launch"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -396,8 +396,8 @@
         "ref": "main",
         "path": "skills/source-driven-development"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -412,8 +412,8 @@
         "ref": "main",
         "path": "skills/spec-driven-development"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -428,8 +428,8 @@
         "ref": "main",
         "path": "skills/test-driven-development"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -444,8 +444,8 @@
         "ref": "main",
         "path": "skills/using-agent-skills"
       },
-      "stars": 60131,
-      "updatedAt": "2026-06-14T08:41:45Z",
+      "stars": 62630,
+      "updatedAt": "2026-06-16T00:13:14Z",
       "provenance": "curated",
       "sourceId": "addyosmani-agent-skills"
     },
@@ -460,7 +460,7 @@
         "ref": "main",
         "path": "skills/algorithmic-art"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -476,7 +476,7 @@
         "ref": "main",
         "path": "skills/brand-guidelines"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -492,7 +492,7 @@
         "ref": "main",
         "path": "skills/canvas-design"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -508,7 +508,7 @@
         "ref": "main",
         "path": "skills/claude-api"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -524,7 +524,7 @@
         "ref": "main",
         "path": "skills/doc-coauthoring"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -540,7 +540,7 @@
         "ref": "main",
         "path": "skills/docx"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -556,7 +556,7 @@
         "ref": "main",
         "path": "skills/frontend-design"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -572,7 +572,7 @@
         "ref": "main",
         "path": "skills/internal-comms"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -588,7 +588,7 @@
         "ref": "main",
         "path": "skills/mcp-builder"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -604,7 +604,7 @@
         "ref": "main",
         "path": "skills/pdf"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -620,7 +620,7 @@
         "ref": "main",
         "path": "skills/pptx"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -636,7 +636,7 @@
         "ref": "main",
         "path": "skills/skill-creator"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -652,7 +652,7 @@
         "ref": "main",
         "path": "skills/slack-gif-creator"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -668,7 +668,7 @@
         "ref": "main",
         "path": "template"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -684,7 +684,7 @@
         "ref": "main",
         "path": "skills/theme-factory"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -700,7 +700,7 @@
         "ref": "main",
         "path": "skills/web-artifacts-builder"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -716,7 +716,7 @@
         "ref": "main",
         "path": "skills/webapp-testing"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -732,7 +732,7 @@
         "ref": "main",
         "path": "skills/xlsx"
       },
-      "stars": 151045,
+      "stars": 152380,
       "updatedAt": "2026-06-09T20:35:19Z",
       "provenance": "curated",
       "sourceId": "anthropic-skills"
@@ -748,8 +748,8 @@
         "ref": "main",
         "path": ".agents/skills/career-ops"
       },
-      "stars": 53876,
-      "updatedAt": "2026-06-15T15:54:51Z",
+      "stars": 54506,
+      "updatedAt": "2026-06-18T10:40:44Z",
       "provenance": "curated",
       "sourceId": "career-ops"
     },
@@ -764,8 +764,8 @@
         "ref": "main",
         "path": "skills/ab-testing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -780,8 +780,8 @@
         "ref": "main",
         "path": "skills/ad-creative"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -796,15 +796,15 @@
         "ref": "main",
         "path": "skills/ads"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
     {
       "id": "coreyhaines-marketing-skills/ai-seo",
       "name": "ai-seo",
-      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' or 'optimize for Claude/Gemini.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' or 'agent-readable site.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -812,8 +812,8 @@
         "ref": "main",
         "path": "skills/ai-seo"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -828,8 +828,8 @@
         "ref": "main",
         "path": "skills/analytics"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -844,8 +844,8 @@
         "ref": "main",
         "path": "skills/aso"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -860,8 +860,8 @@
         "ref": "main",
         "path": "skills/churn-prevention"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -876,8 +876,8 @@
         "ref": "main",
         "path": "skills/co-marketing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -892,8 +892,8 @@
         "ref": "main",
         "path": "skills/cold-email"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -908,8 +908,8 @@
         "ref": "main",
         "path": "skills/community-marketing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -924,8 +924,8 @@
         "ref": "main",
         "path": "skills/competitor-profiling"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -940,8 +940,8 @@
         "ref": "main",
         "path": "skills/competitors"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -956,8 +956,8 @@
         "ref": "main",
         "path": "skills/content-strategy"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -972,15 +972,15 @@
         "ref": "main",
         "path": "skills/copy-editing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
     {
       "id": "coreyhaines-marketing-skills/copywriting",
       "name": "copywriting",
-      "description": "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing.",
+      "description": "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" \"CTA copy,\" \"value proposition,\" \"tagline,\" \"subheadline,\" \"hero section copy,\" \"above the fold,\" \"this copy is weak,\" \"make this more compelling,\" or \"help me describe my product.\" Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -988,8 +988,8 @@
         "ref": "main",
         "path": "skills/copywriting"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1004,8 +1004,8 @@
         "ref": "main",
         "path": "skills/cro"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1020,8 +1020,8 @@
         "ref": "main",
         "path": "skills/customer-research"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1036,8 +1036,8 @@
         "ref": "main",
         "path": "skills/directory-submissions"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1052,8 +1052,8 @@
         "ref": "main",
         "path": "skills/emails"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1068,8 +1068,8 @@
         "ref": "main",
         "path": "skills/free-tools"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1084,15 +1084,15 @@
         "ref": "main",
         "path": "skills/image"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
     {
       "id": "coreyhaines-marketing-skills/launch",
       "name": "launch",
-      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'launch checklist,' 'GTM plan,' or 'we're about to ship.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas.",
+      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' 'product update,' 'how do I launch this,' 'launch checklist,' 'GTM plan,' or 'we're about to ship.' Use this whenever someone is preparing to release something publicly. For ongoing marketing after launch, see marketing-ideas. For the offer being launched (bonuses, guarantees, scarcity, naming), see offers.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -1100,8 +1100,8 @@
         "ref": "main",
         "path": "skills/launch"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1116,8 +1116,8 @@
         "ref": "main",
         "path": "skills/lead-magnets"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1132,8 +1132,8 @@
         "ref": "main",
         "path": "skills/marketing-ideas"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1148,8 +1148,8 @@
         "ref": "main",
         "path": "skills/marketing-plan"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1164,8 +1164,24 @@
         "ref": "main",
         "path": "skills/marketing-psychology"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
+      "provenance": "curated",
+      "sourceId": "coreyhaines-marketing-skills"
+    },
+    {
+      "id": "coreyhaines-marketing-skills/offers",
+      "name": "offers",
+      "description": "When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, and payment structure. Also use when the user mentions 'offer,' 'offer design,' 'build an offer,' 'grand slam offer,' 'irresistible offer,' 'value stack,' 'bonus stack,' 'guarantee,' 'risk reversal,' 'money-back guarantee,' 'scarcity,' 'urgency,' 'high-ticket offer,' 'productize a service,' 'naming an offer,' 'payment plan,' 'down-sell,' 'upsell offer,' or 'why isn't my offer converting.' Best for services, agencies, courses, coaching, info products, high-ticket B2B, and direct-response. If you run pure self-serve SaaS, read pricing first — tiers and packaging do more work there. For price level itself (tiers, freemium, value metric), see pricing. For the page that presents the offer, see copywriting. For the launch moment, see launch. For sales collateral, see sales-enablement.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "coreyhaines31/marketingskills",
+        "ref": "main",
+        "path": "skills/offers"
+      },
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1180,8 +1196,8 @@
         "ref": "main",
         "path": "skills/onboarding"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1196,8 +1212,8 @@
         "ref": "main",
         "path": "skills/paywalls"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1212,15 +1228,15 @@
         "ref": "main",
         "path": "skills/popups"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
     {
       "id": "coreyhaines-marketing-skills/pricing",
       "name": "pricing",
-      "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' 'Van Westendorp,' 'willingness to pay,' 'monetization,' 'how much should I charge,' 'my pricing is wrong,' 'pricing page,' 'annual vs monthly,' 'per seat pricing,' or 'should I offer a free plan.' Use this whenever someone is figuring out what to charge or how to structure their plans. For in-app upgrade screens, see paywalls.",
+      "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' 'Van Westendorp,' 'willingness to pay,' 'monetization,' 'how much should I charge,' 'my pricing is wrong,' 'pricing page,' 'annual vs monthly,' 'per seat pricing,' or 'should I offer a free plan.' Use this whenever someone is figuring out what to charge or how to structure their plans. For in-app upgrade screens, see paywalls. For offer construction (bonuses, guarantees, value framing, naming) on services/courses/coaching/high-ticket B2B, see offers.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -1228,8 +1244,8 @@
         "ref": "main",
         "path": "skills/pricing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1244,8 +1260,8 @@
         "ref": "main",
         "path": "skills/product-marketing"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1260,8 +1276,8 @@
         "ref": "main",
         "path": "skills/programmatic-seo"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1276,8 +1292,8 @@
         "ref": "main",
         "path": "skills/prospecting"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1292,8 +1308,8 @@
         "ref": "main",
         "path": "skills/public-relations"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1308,8 +1324,8 @@
         "ref": "main",
         "path": "skills/referrals"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1324,15 +1340,15 @@
         "ref": "main",
         "path": "skills/revops"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
     {
       "id": "coreyhaines-marketing-skills/sales-enablement",
       "name": "sales-enablement",
-      "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' 'leave-behind,' 'objection handling,' 'deal-specific ROI analysis,' 'demo script,' 'talk track,' 'sales playbook,' 'proposal template,' 'buyer persona card,' 'help my sales team,' 'sales materials,' or 'what should I give my sales reps.' Use this for any document or asset that helps a sales team close deals. For competitor comparison pages and battle cards, see competitors. For marketing website copy, see copywriting. For cold outreach emails, see cold-email.",
+      "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' 'leave-behind,' 'objection handling,' 'deal-specific ROI analysis,' 'demo script,' 'talk track,' 'sales playbook,' 'proposal template,' 'buyer persona card,' 'help my sales team,' 'sales materials,' or 'what should I give my sales reps.' Use this for any document or asset that helps a sales team close deals. For competitor comparison pages and battle cards, see competitors. For marketing website copy, see copywriting. For cold outreach emails, see cold-email. For the offer being sold (bonuses, guarantees, pricing structure), see offers.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -1340,8 +1356,8 @@
         "ref": "main",
         "path": "skills/sales-enablement"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1356,8 +1372,8 @@
         "ref": "main",
         "path": "skills/schema"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1372,8 +1388,8 @@
         "ref": "main",
         "path": "skills/seo-audit"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1388,8 +1404,8 @@
         "ref": "main",
         "path": "skills/signup"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1404,8 +1420,8 @@
         "ref": "main",
         "path": "skills/site-architecture"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1420,8 +1436,8 @@
         "ref": "main",
         "path": "skills/sms"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1436,8 +1452,8 @@
         "ref": "main",
         "path": "skills/social"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1452,8 +1468,8 @@
         "ref": "main",
         "path": "skills/video"
       },
-      "stars": 33415,
-      "updatedAt": "2026-06-13T06:46:27Z",
+      "stars": 33877,
+      "updatedAt": "2026-06-17T06:35:43Z",
       "provenance": "curated",
       "sourceId": "coreyhaines-marketing-skills"
     },
@@ -1468,8 +1484,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-deploy"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1484,15 +1500,15 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-endpoint-management"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
     {
       "id": "google-skills/agent-platform-eval-flywheel",
       "name": "agent-platform-eval-flywheel",
-      "description": "Measure and improve the quality of AI models and agents on Google Cloud using the Eval Quality Flywheel methodology. Use when evaluating an agent or model, building an eval dataset, picking or writing evaluation metrics, analyzing failures, comparing results before and after a fix, or when guidance is needed on Agent Platform eval methodology — including dataset schema, LLM-as-judge scoring, and common failure causes. For fine-tuning, use agent-platform-tuning. For deployment, use agent-platform-deploy.",
+      "description": "Measures and improves the quality of AI models and agents on Google Cloud using the Eval Quality Flywheel methodology. Use when evaluating an agent or model, building an eval dataset, picking or writing evaluation metrics, analyzing failures, comparing results before and after a fix, or when guidance is needed on Agent Platform eval methodology — including dataset schema, LLM-as-judge scoring, and common failure causes. For fine-tuning, use agent-platform-tuning. For general production deployment, use agent-platform-deploy.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -1500,8 +1516,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-eval-flywheel"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1516,8 +1532,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-inference"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1532,8 +1548,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-migrate-from-ai-studio"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1548,8 +1564,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-model-registry"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1564,8 +1580,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-prompt-management"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1580,8 +1596,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-rag-engine-management"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1596,8 +1612,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-skill-registry"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1612,8 +1628,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-tuning"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1628,8 +1644,8 @@
         "ref": "main",
         "path": "skills/cloud/agent-platform-tuning-management"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1644,8 +1660,8 @@
         "ref": "main",
         "path": "skills/cloud/alloydb-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1660,8 +1676,8 @@
         "ref": "main",
         "path": "skills/cloud/bigquery-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1676,8 +1692,8 @@
         "ref": "main",
         "path": "skills/cloud/cloud-run-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1692,8 +1708,8 @@
         "ref": "main",
         "path": "skills/cloud/cloud-sql-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1708,8 +1724,8 @@
         "ref": "main",
         "path": "skills/cloud/firebase-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1724,8 +1740,8 @@
         "ref": "main",
         "path": "skills/cloud/gcloud"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1740,8 +1756,8 @@
         "ref": "main",
         "path": "skills/cloud/gemini-agents-api"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1756,8 +1772,8 @@
         "ref": "main",
         "path": "skills/cloud/gemini-api"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1772,8 +1788,8 @@
         "ref": "main",
         "path": "skills/cloud/gemini-interactions-api"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1788,8 +1804,8 @@
         "ref": "main",
         "path": "skills/cloud/gke-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1804,8 +1820,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-networking-observability"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1820,8 +1836,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-recipe-auth"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1836,8 +1852,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-recipe-onboarding"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1852,8 +1868,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-cost-optimization"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1868,8 +1884,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-operational-excellence"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1884,8 +1900,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-performance-optimization"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1900,8 +1916,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-reliability"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1916,8 +1932,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-security"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1932,8 +1948,8 @@
         "ref": "main",
         "path": "skills/cloud/google-cloud-waf-sustainability"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1948,8 +1964,8 @@
         "ref": "main",
         "path": "skills/cloud/workload-manager-basics"
       },
-      "stars": 13698,
-      "updatedAt": "2026-06-13T19:49:32Z",
+      "stars": 13874,
+      "updatedAt": "2026-06-18T03:07:19Z",
       "provenance": "curated",
       "sourceId": "google-skills"
     },
@@ -1964,8 +1980,8 @@
         "ref": "main",
         "path": "skills/hf-cli"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -1980,8 +1996,8 @@
         "ref": "main",
         "path": "skills/hf-mem"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -1996,8 +2012,8 @@
         "ref": "main",
         "path": "skills/huggingface-best"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2012,8 +2028,8 @@
         "ref": "main",
         "path": "skills/huggingface-community-evals"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2028,8 +2044,8 @@
         "ref": "main",
         "path": "skills/huggingface-datasets"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2044,8 +2060,8 @@
         "ref": "main",
         "path": "skills/huggingface-gradio"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2060,8 +2076,8 @@
         "ref": "main",
         "path": "skills/huggingface-llm-trainer"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2076,8 +2092,8 @@
         "ref": "main",
         "path": "skills/huggingface-local-models"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2092,8 +2108,8 @@
         "ref": "main",
         "path": "skills/huggingface-lora-space-builder"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2108,8 +2124,8 @@
         "ref": "main",
         "path": "skills/huggingface-paper-publisher"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2124,8 +2140,8 @@
         "ref": "main",
         "path": "skills/huggingface-papers"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2140,8 +2156,8 @@
         "ref": "main",
         "path": "skills/huggingface-spaces"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2156,8 +2172,8 @@
         "ref": "main",
         "path": "skills/huggingface-tool-builder"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2172,8 +2188,8 @@
         "ref": "main",
         "path": "skills/huggingface-trackio"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2188,8 +2204,8 @@
         "ref": "main",
         "path": "skills/huggingface-vision-trainer"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2204,8 +2220,8 @@
         "ref": "main",
         "path": "skills/huggingface-zerogpu"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2220,8 +2236,8 @@
         "ref": "main",
         "path": "skills/train-sentence-transformers"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2236,8 +2252,8 @@
         "ref": "main",
         "path": "skills/transformers-js"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2252,8 +2268,8 @@
         "ref": "main",
         "path": "skills/trl-training"
       },
-      "stars": 10674,
-      "updatedAt": "2026-06-12T09:25:39Z",
+      "stars": 10691,
+      "updatedAt": "2026-06-16T10:45:09Z",
       "provenance": "curated",
       "sourceId": "huggingface-skills"
     },
@@ -2268,7 +2284,7 @@
         "ref": "main",
         "path": ""
       },
-      "stars": 24308,
+      "stars": 24819,
       "updatedAt": "2026-06-07T23:28:05Z",
       "provenance": "curated",
       "sourceId": "humanizer"
@@ -2284,7 +2300,7 @@
         "ref": "main",
         "path": "skills/karpathy-guidelines"
       },
-      "stars": 176016,
+      "stars": 178041,
       "updatedAt": "2026-04-20T10:05:04Z",
       "provenance": "curated",
       "sourceId": "karpathy-skills"
@@ -2300,24 +2316,56 @@
         "ref": "main",
         "path": "skills/last30days"
       },
-      "stars": 42711,
-      "updatedAt": "2026-06-10T00:33:31Z",
+      "stars": 44217,
+      "updatedAt": "2026-06-18T06:25:33Z",
       "provenance": "curated",
       "sourceId": "last30days"
     },
     {
-      "id": "mattpocock-skills/caveman",
-      "name": "caveman",
-      "description": "Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler, articles, and pleasantries while keeping full technical accuracy. Use when user says \"caveman mode\", \"talk like caveman\", \"use caveman\", \"less tokens\", \"be brief\", or invokes /caveman.",
+      "id": "mattpocock-skills/ask-matt",
+      "name": "ask-matt",
+      "description": "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
       "tags": [],
       "format": "skill-md",
       "source": {
         "repo": "mattpocock/skills",
         "ref": "main",
-        "path": "skills/productivity/caveman"
+        "path": "skills/engineering/ask-matt"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/codebase-design",
+      "name": "codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/engineering/codebase-design"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/decision-mapping",
+      "name": "decision-mapping",
+      "description": "Turn a loose idea into a sequenced map of investigation tickets, then drive them to resolution one at a time.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/in-progress/decision-mapping"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2332,24 +2380,40 @@
         "ref": "main",
         "path": "skills/deprecated/design-an-interface"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
-      "id": "mattpocock-skills/diagnose",
-      "name": "diagnose",
-      "description": "Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use when user says \"diagnose this\" / \"debug this\", reports a bug, says something is broken/throwing/failing, or describes a performance regression.",
+      "id": "mattpocock-skills/diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
       "tags": [],
       "format": "skill-md",
       "source": {
         "repo": "mattpocock/skills",
         "ref": "main",
-        "path": "skills/engineering/diagnose"
+        "path": "skills/engineering/diagnosing-bugs"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/domain-modeling",
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skill needs to maintain the domain model.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/engineering/domain-modeling"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2364,8 +2428,8 @@
         "ref": "main",
         "path": "skills/personal/edit-article"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2380,15 +2444,15 @@
         "ref": "main",
         "path": "skills/misc/git-guardrails-claude-code"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/grill-me",
       "name": "grill-me",
-      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
+      "description": "A relentless interview to sharpen a plan or design.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2396,15 +2460,15 @@
         "ref": "main",
         "path": "skills/productivity/grill-me"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/grill-with-docs",
       "name": "grill-with-docs",
-      "description": "Grilling session that challenges your plan against the existing domain model, sharpens terminology, and updates documentation (CONTEXT.md, ADRs) inline as decisions crystallise. Use when user wants to stress-test a plan against their project's language and documented decisions.",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2412,8 +2476,24 @@
         "ref": "main",
         "path": "skills/engineering/grill-with-docs"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/grilling",
+      "name": "grilling",
+      "description": "Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/productivity/grilling"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2428,15 +2508,31 @@
         "ref": "main",
         "path": "skills/productivity/handoff"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/implement",
+      "name": "implement",
+      "description": "Implement a piece of work based on a PRD or set of issues.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/engineering/implement"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/improve-codebase-architecture",
       "name": "improve-codebase-architecture",
-      "description": "Find deepening opportunities in a codebase, informed by the domain language in CONTEXT.md and the decisions in docs/adr/. Use when the user wants to improve architecture, find refactoring opportunities, consolidate tightly-coupled modules, or make a codebase more testable and AI-navigable.",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2444,8 +2540,8 @@
         "ref": "main",
         "path": "skills/engineering/improve-codebase-architecture"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2460,8 +2556,8 @@
         "ref": "main",
         "path": "skills/misc/migrate-to-shoehorn"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2476,15 +2572,15 @@
         "ref": "main",
         "path": "skills/personal/obsidian-vault"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/prototype",
       "name": "prototype",
-      "description": "Build a throwaway prototype to flesh out a design before committing to it. Routes between two branches — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route. Use when the user wants to prototype, sanity-check a data model or state machine, mock up a UI, explore design options, or says \"prototype this\", \"let me play with it\", \"try a few designs\".",
+      "description": "Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2492,8 +2588,8 @@
         "ref": "main",
         "path": "skills/engineering/prototype"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2508,8 +2604,8 @@
         "ref": "main",
         "path": "skills/deprecated/qa"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2524,8 +2620,24 @@
         "ref": "main",
         "path": "skills/deprecated/request-refactor-plan"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/resolving-merge-conflicts",
+      "name": "resolving-merge-conflicts",
+      "description": "Use when you need to resolve an in-progress git merge/rebase conflict.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/engineering/resolving-merge-conflicts"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2540,8 +2652,8 @@
         "ref": "main",
         "path": "skills/in-progress/review"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2556,15 +2668,15 @@
         "ref": "main",
         "path": "skills/misc/scaffold-exercises"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/setup-matt-pocock-skills",
       "name": "setup-matt-pocock-skills",
-      "description": "Sets up an `## Agent skills` block in AGENTS.md/CLAUDE.md and `docs/agents/` so the engineering skills know this repo's issue tracker (GitHub or local markdown), triage label vocabulary, and domain doc layout. Run before first use of `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`, `improve-codebase-architecture`, or `zoom-out` — or if those skills appear to be missing context about the issue tracker, triage labels, or domain docs.",
+      "description": "Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2572,8 +2684,8 @@
         "ref": "main",
         "path": "skills/engineering/setup-matt-pocock-skills"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2588,15 +2700,15 @@
         "ref": "main",
         "path": "skills/misc/setup-pre-commit"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/tdd",
       "name": "tdd",
-      "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development.",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2604,8 +2716,8 @@
         "ref": "main",
         "path": "skills/engineering/tdd"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2620,15 +2732,15 @@
         "ref": "main",
         "path": "skills/productivity/teach"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/to-issues",
       "name": "to-issues",
-      "description": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices. Use when user wants to convert a plan into issues, create implementation tickets, or break down work into issues.",
+      "description": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2636,15 +2748,15 @@
         "ref": "main",
         "path": "skills/engineering/to-issues"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/to-prd",
       "name": "to-prd",
-      "description": "Turn the current conversation context into a PRD and publish it to the project issue tracker. Use when user wants to create a PRD from the current context.",
+      "description": "Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2652,15 +2764,15 @@
         "ref": "main",
         "path": "skills/engineering/to-prd"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
     {
       "id": "mattpocock-skills/triage",
       "name": "triage",
-      "description": "Triage issues through a state machine driven by triage roles. Use when user wants to create an issue, triage issues, review incoming bugs or feature requests, prepare issues for an AFK agent, or manage issue workflow.",
+      "description": "Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs.",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -2668,8 +2780,8 @@
         "ref": "main",
         "path": "skills/engineering/triage"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2684,24 +2796,8 @@
         "ref": "main",
         "path": "skills/deprecated/ubiquitous-language"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
-      "provenance": "curated",
-      "sourceId": "mattpocock-skills"
-    },
-    {
-      "id": "mattpocock-skills/write-a-skill",
-      "name": "write-a-skill",
-      "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, or build a new skill.",
-      "tags": [],
-      "format": "skill-md",
-      "source": {
-        "repo": "mattpocock/skills",
-        "ref": "main",
-        "path": "skills/productivity/write-a-skill"
-      },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2716,8 +2812,8 @@
         "ref": "main",
         "path": "skills/in-progress/writing-beats"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2732,8 +2828,24 @@
         "ref": "main",
         "path": "skills/in-progress/writing-fragments"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
+      "provenance": "curated",
+      "sourceId": "mattpocock-skills"
+    },
+    {
+      "id": "mattpocock-skills/writing-great-skills",
+      "name": "writing-great-skills",
+      "description": "Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.",
+      "tags": [],
+      "format": "skill-md",
+      "source": {
+        "repo": "mattpocock/skills",
+        "ref": "main",
+        "path": "skills/productivity/writing-great-skills"
+      },
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2748,24 +2860,8 @@
         "ref": "main",
         "path": "skills/in-progress/writing-shape"
       },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
-      "provenance": "curated",
-      "sourceId": "mattpocock-skills"
-    },
-    {
-      "id": "mattpocock-skills/zoom-out",
-      "name": "zoom-out",
-      "description": "Tell the agent to zoom out and give broader context or a higher-level perspective. Use when you're unfamiliar with a section of code or need to understand how it fits into the bigger picture.",
-      "tags": [],
-      "format": "skill-md",
-      "source": {
-        "repo": "mattpocock/skills",
-        "ref": "main",
-        "path": "skills/engineering/zoom-out"
-      },
-      "stars": 129812,
-      "updatedAt": "2026-06-12T08:25:23Z",
+      "stars": 134603,
+      "updatedAt": "2026-06-18T08:41:52Z",
       "provenance": "curated",
       "sourceId": "mattpocock-skills"
     },
@@ -2780,8 +2876,8 @@
         "ref": "main",
         "path": ""
       },
-      "stars": 16468,
-      "updatedAt": "2026-06-15T16:17:27Z",
+      "stars": 16597,
+      "updatedAt": "2026-06-18T10:11:50Z",
       "provenance": "curated",
       "sourceId": "notebooklm"
     },
@@ -2796,7 +2892,7 @@
         "ref": "main",
         "path": "skills/defuddle"
       },
-      "stars": 35711,
+      "stars": 36013,
       "updatedAt": "2026-06-08T16:12:01Z",
       "provenance": "curated",
       "sourceId": "obsidian-skills"
@@ -2812,7 +2908,7 @@
         "ref": "main",
         "path": "skills/json-canvas"
       },
-      "stars": 35711,
+      "stars": 36013,
       "updatedAt": "2026-06-08T16:12:01Z",
       "provenance": "curated",
       "sourceId": "obsidian-skills"
@@ -2828,7 +2924,7 @@
         "ref": "main",
         "path": "skills/obsidian-bases"
       },
-      "stars": 35711,
+      "stars": 36013,
       "updatedAt": "2026-06-08T16:12:01Z",
       "provenance": "curated",
       "sourceId": "obsidian-skills"
@@ -2844,7 +2940,7 @@
         "ref": "main",
         "path": "skills/obsidian-cli"
       },
-      "stars": 35711,
+      "stars": 36013,
       "updatedAt": "2026-06-08T16:12:01Z",
       "provenance": "curated",
       "sourceId": "obsidian-skills"
@@ -2860,7 +2956,7 @@
         "ref": "main",
         "path": "skills/obsidian-markdown"
       },
-      "stars": 35711,
+      "stars": 36013,
       "updatedAt": "2026-06-08T16:12:01Z",
       "provenance": "curated",
       "sourceId": "obsidian-skills"
@@ -2876,8 +2972,8 @@
         "ref": "main",
         "path": "skills/.curated/aspnet-core"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2892,8 +2988,8 @@
         "ref": "main",
         "path": "skills/.curated/chatgpt-apps"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2908,8 +3004,8 @@
         "ref": "main",
         "path": "skills/.curated/cli-creator"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2924,8 +3020,8 @@
         "ref": "main",
         "path": "skills/.curated/cloudflare-deploy"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2940,8 +3036,8 @@
         "ref": "main",
         "path": "skills/.curated/define-goal"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2956,8 +3052,8 @@
         "ref": "main",
         "path": "skills/.curated/figma"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2972,8 +3068,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-code-connect-components"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -2988,8 +3084,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-create-design-system-rules"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3004,8 +3100,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-create-new-file"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3020,8 +3116,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-generate-design"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3036,8 +3132,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-generate-library"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3052,8 +3148,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-implement-design"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3068,8 +3164,8 @@
         "ref": "main",
         "path": "skills/.curated/figma-use"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3084,8 +3180,8 @@
         "ref": "main",
         "path": "skills/.curated/gh-address-comments"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3100,8 +3196,8 @@
         "ref": "main",
         "path": "skills/.curated/gh-fix-ci"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3116,8 +3212,8 @@
         "ref": "main",
         "path": "skills/.curated/hatch-pet"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3132,8 +3228,8 @@
         "ref": "main",
         "path": "skills/.system/imagegen"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3148,8 +3244,8 @@
         "ref": "main",
         "path": "skills/.curated/jupyter-notebook"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3164,8 +3260,8 @@
         "ref": "main",
         "path": "skills/.curated/linear"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3180,8 +3276,8 @@
         "ref": "main",
         "path": "skills/.curated/migrate-to-codex"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3196,8 +3292,8 @@
         "ref": "main",
         "path": "skills/.curated/netlify-deploy"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3212,8 +3308,8 @@
         "ref": "main",
         "path": "skills/.curated/notion-knowledge-capture"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3228,8 +3324,8 @@
         "ref": "main",
         "path": "skills/.curated/notion-meeting-intelligence"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3244,8 +3340,8 @@
         "ref": "main",
         "path": "skills/.curated/notion-research-documentation"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3260,8 +3356,8 @@
         "ref": "main",
         "path": "skills/.curated/notion-spec-to-implementation"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3276,8 +3372,8 @@
         "ref": "main",
         "path": "skills/.curated/openai-docs"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3292,8 +3388,8 @@
         "ref": "main",
         "path": "skills/.curated/pdf"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3308,8 +3404,8 @@
         "ref": "main",
         "path": "skills/.curated/playwright"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3324,8 +3420,8 @@
         "ref": "main",
         "path": "skills/.curated/playwright-interactive"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3340,8 +3436,8 @@
         "ref": "main",
         "path": "skills/.system/plugin-creator"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3356,8 +3452,8 @@
         "ref": "main",
         "path": "skills/.curated/render-deploy"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3372,8 +3468,8 @@
         "ref": "main",
         "path": "skills/.curated/screenshot"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3388,8 +3484,8 @@
         "ref": "main",
         "path": "skills/.curated/security-best-practices"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3404,8 +3500,8 @@
         "ref": "main",
         "path": "skills/.curated/security-ownership-map"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3420,8 +3516,8 @@
         "ref": "main",
         "path": "skills/.curated/security-threat-model"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3436,8 +3532,8 @@
         "ref": "main",
         "path": "skills/.curated/sentry"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3452,8 +3548,8 @@
         "ref": "main",
         "path": "skills/.system/skill-creator"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3468,8 +3564,8 @@
         "ref": "main",
         "path": "skills/.system/skill-installer"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3484,8 +3580,8 @@
         "ref": "main",
         "path": "skills/.curated/speech"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3500,8 +3596,8 @@
         "ref": "main",
         "path": "skills/.curated/transcribe"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3516,8 +3612,8 @@
         "ref": "main",
         "path": "skills/.curated/vercel-deploy"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3532,8 +3628,8 @@
         "ref": "main",
         "path": "skills/.curated/winui-app"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3548,8 +3644,8 @@
         "ref": "main",
         "path": "skills/.curated/yeet"
       },
-      "stars": 22229,
-      "updatedAt": "2026-05-29T16:20:41Z",
+      "stars": 22458,
+      "updatedAt": "2026-06-17T19:15:40Z",
       "provenance": "curated",
       "sourceId": "openai-skills"
     },
@@ -3564,8 +3660,8 @@
         "ref": "main",
         "path": "skills/brainstorming"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3580,8 +3676,8 @@
         "ref": "main",
         "path": "skills/dispatching-parallel-agents"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3596,8 +3692,8 @@
         "ref": "main",
         "path": "skills/executing-plans"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3612,8 +3708,8 @@
         "ref": "main",
         "path": "skills/finishing-a-development-branch"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3628,8 +3724,8 @@
         "ref": "main",
         "path": "skills/receiving-code-review"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3644,8 +3740,8 @@
         "ref": "main",
         "path": "skills/requesting-code-review"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3660,8 +3756,8 @@
         "ref": "main",
         "path": "skills/subagent-driven-development"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3676,8 +3772,8 @@
         "ref": "main",
         "path": "skills/systematic-debugging"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3692,8 +3788,8 @@
         "ref": "main",
         "path": "skills/test-driven-development"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3708,15 +3804,15 @@
         "ref": "main",
         "path": "skills/using-git-worktrees"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
     {
       "id": "superpowers/using-superpowers",
       "name": "using-superpowers",
-      "description": "Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
       "tags": [],
       "format": "skill-md",
       "source": {
@@ -3724,8 +3820,8 @@
         "ref": "main",
         "path": "skills/using-superpowers"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3740,8 +3836,8 @@
         "ref": "main",
         "path": "skills/verification-before-completion"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3756,8 +3852,8 @@
         "ref": "main",
         "path": "skills/writing-plans"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3772,8 +3868,8 @@
         "ref": "main",
         "path": "skills/writing-skills"
       },
-      "stars": 228619,
-      "updatedAt": "2026-06-13T22:17:11Z",
+      "stars": 231776,
+      "updatedAt": "2026-06-17T20:58:54Z",
       "provenance": "curated",
       "sourceId": "superpowers"
     },
@@ -3788,8 +3884,8 @@
         "ref": "main",
         "path": "skills/brandkit"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3804,8 +3900,8 @@
         "ref": "main",
         "path": "skills/taste-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3820,8 +3916,8 @@
         "ref": "main",
         "path": "skills/taste-skill-v1"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3836,8 +3932,8 @@
         "ref": "main",
         "path": "skills/output-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3852,8 +3948,8 @@
         "ref": "main",
         "path": "skills/gpt-tasteskill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3868,8 +3964,8 @@
         "ref": "main",
         "path": "skills/soft-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3884,8 +3980,8 @@
         "ref": "main",
         "path": "skills/image-to-code-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3900,8 +3996,8 @@
         "ref": "main",
         "path": "skills/imagegen-frontend-mobile"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3916,8 +4012,8 @@
         "ref": "main",
         "path": "skills/imagegen-frontend-web"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3932,8 +4028,8 @@
         "ref": "main",
         "path": "skills/brutalist-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3948,8 +4044,8 @@
         "ref": "main",
         "path": "skills/minimalist-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3964,8 +4060,8 @@
         "ref": "main",
         "path": "skills/redesign-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3980,8 +4076,8 @@
         "ref": "main",
         "path": "skills/stitch-skill"
       },
-      "stars": 44341,
-      "updatedAt": "2026-06-12T15:11:11Z",
+      "stars": 46328,
+      "updatedAt": "2026-06-17T14:45:14Z",
       "provenance": "curated",
       "sourceId": "taste-skill"
     },
@@ -3996,7 +4092,7 @@
         "ref": "main",
         "path": ".claude/skills/banner-design"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4012,7 +4108,7 @@
         "ref": "main",
         "path": ".claude/skills/brand"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4028,7 +4124,7 @@
         "ref": "main",
         "path": ".claude/skills/design"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4044,7 +4140,7 @@
         "ref": "main",
         "path": ".claude/skills/design-system"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4060,7 +4156,7 @@
         "ref": "main",
         "path": ".claude/skills/slides"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4076,7 +4172,7 @@
         "ref": "main",
         "path": ".claude/skills/ui-styling"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4092,7 +4188,7 @@
         "ref": "main",
         "path": ".claude/skills/ui-ux-pro-max"
       },
-      "stars": 91967,
+      "stars": 93332,
       "updatedAt": "2026-04-03T05:08:19Z",
       "provenance": "curated",
       "sourceId": "ui-ux-pro-max"
@@ -4108,7 +4204,7 @@
         "ref": "main",
         "path": "skills/deploy-to-vercel"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4124,7 +4220,7 @@
         "ref": "main",
         "path": "skills/vercel-cli-with-tokens"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4140,7 +4236,7 @@
         "ref": "main",
         "path": "skills/vercel-optimize"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4156,7 +4252,7 @@
         "ref": "main",
         "path": "skills/react-best-practices"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4172,7 +4268,7 @@
         "ref": "main",
         "path": "skills/react-view-transitions"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4188,7 +4284,7 @@
         "ref": "main",
         "path": "skills/web-design-guidelines"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4204,7 +4300,7 @@
         "ref": "main",
         "path": "skills/writing-guidelines"
       },
-      "stars": 27945,
+      "stars": 28075,
       "updatedAt": "2026-06-10T21:21:47Z",
       "provenance": "curated",
       "sourceId": "vercel-agent-skills"
@@ -4220,8 +4316,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/accessibility-compliance"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4236,8 +4332,8 @@
         "ref": "main",
         "path": "plugins/data-engineering/skills/airflow-dag-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4252,8 +4348,8 @@
         "ref": "main",
         "path": "plugins/framework-migration/skills/angular-migration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4268,8 +4364,8 @@
         "ref": "main",
         "path": "plugins/reverse-engineering/skills/anti-reversing-techniques"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4284,8 +4380,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/api-design-principles"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4300,8 +4396,8 @@
         "ref": "main",
         "path": "plugins/documentation-generation/skills/architecture-decision-records"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4316,8 +4412,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/architecture-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4332,8 +4428,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/async-python-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4348,8 +4444,8 @@
         "ref": "main",
         "path": "plugins/security-scanning/skills/attack-tree-construction"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4364,8 +4460,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/auth-implementation-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4380,8 +4476,8 @@
         "ref": "main",
         "path": "plugins/quantitative-trading/skills/backtesting-frameworks"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4396,8 +4492,8 @@
         "ref": "main",
         "path": "plugins/shell-scripting/skills/bash-defensive-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4412,8 +4508,8 @@
         "ref": "main",
         "path": "plugins/shell-scripting/skills/bats-testing-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4428,8 +4524,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/bazel-build-optimization"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4444,8 +4540,8 @@
         "ref": "main",
         "path": "plugins/payment-processing/skills/billing-automation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4460,8 +4556,8 @@
         "ref": "main",
         "path": "plugins/reverse-engineering/skills/binary-analysis-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4476,8 +4572,8 @@
         "ref": "main",
         "path": "plugins/block-no-verify/skills/block-no-verify-hook"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4492,8 +4588,8 @@
         "ref": "main",
         "path": "plugins/brand-landingpage/skills/brand-landingpage"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4508,8 +4604,8 @@
         "ref": "main",
         "path": "plugins/documentation-generation/skills/changelog-automation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4524,8 +4620,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/code-review-excellence"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4540,8 +4636,8 @@
         "ref": "main",
         "path": "plugins/startup-business-analyst/skills/competitive-landscape"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4556,8 +4652,8 @@
         "ref": "main",
         "path": "plugins/conductor/skills/context-driven-development"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4572,8 +4668,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/cost-optimization"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4588,8 +4684,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/cqrs-implementation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4604,8 +4700,8 @@
         "ref": "main",
         "path": "plugins/data-engineering/skills/data-quality-frameworks"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4620,8 +4716,8 @@
         "ref": "main",
         "path": "plugins/business-analytics/skills/data-storytelling"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4636,8 +4732,8 @@
         "ref": "main",
         "path": "plugins/framework-migration/skills/database-migration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4652,8 +4748,8 @@
         "ref": "main",
         "path": "plugins/data-engineering/skills/dbt-transformation-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4668,8 +4764,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/debugging-strategies"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4684,8 +4780,8 @@
         "ref": "main",
         "path": "plugins/blockchain-web3/skills/defi-protocol-templates"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4700,8 +4796,8 @@
         "ref": "main",
         "path": "plugins/framework-migration/skills/dependency-upgrade"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4716,8 +4812,8 @@
         "ref": "main",
         "path": "plugins/cicd-automation/skills/deployment-pipeline-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4732,8 +4828,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/design-system-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4748,8 +4844,8 @@
         "ref": "main",
         "path": "plugins/observability-monitoring/skills/distributed-tracing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4764,8 +4860,8 @@
         "ref": "main",
         "path": "plugins/dotnet-contribution/skills/dotnet-backend-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4780,8 +4876,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/e2e-testing-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4796,8 +4892,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/embedding-strategies"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4812,8 +4908,8 @@
         "ref": "main",
         "path": "plugins/hr-legal-compliance/skills/employment-contract-templates"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4828,8 +4924,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/error-handling-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4844,8 +4940,8 @@
         "ref": "main",
         "path": "plugins/plugin-eval/skills/evaluation-methodology"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4860,8 +4956,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/event-store-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4876,8 +4972,8 @@
         "ref": "main",
         "path": "plugins/api-scaffolding/skills/fastapi-templates"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4892,8 +4988,8 @@
         "ref": "main",
         "path": "plugins/hr-legal-compliance/skills/gdpr-data-handling"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4908,8 +5004,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/git-advanced-workflows"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4924,8 +5020,8 @@
         "ref": "main",
         "path": "plugins/cicd-automation/skills/github-actions-templates"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4940,8 +5036,8 @@
         "ref": "main",
         "path": "plugins/cicd-automation/skills/gitlab-ci-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4956,8 +5052,8 @@
         "ref": "main",
         "path": "plugins/kubernetes-operations/skills/gitops-workflow"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4972,8 +5068,8 @@
         "ref": "main",
         "path": "plugins/systems-programming/skills/go-concurrency-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -4988,8 +5084,8 @@
         "ref": "main",
         "path": "plugins/game-development/skills/godot-gdscript-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5004,8 +5100,8 @@
         "ref": "main",
         "path": "plugins/observability-monitoring/skills/grafana-dashboards"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5020,8 +5116,8 @@
         "ref": "main",
         "path": "plugins/documentation-standards/skills/hads"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5036,8 +5132,8 @@
         "ref": "main",
         "path": "plugins/kubernetes-operations/skills/helm-chart-scaffolding"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5052,8 +5148,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/hybrid-cloud-networking"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5068,8 +5164,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/hybrid-search-implementation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5084,8 +5180,8 @@
         "ref": "main",
         "path": "plugins/incident-response/skills/incident-runbook-templates"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5100,8 +5196,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/interaction-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5116,8 +5212,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/istio-traffic-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5132,8 +5228,8 @@
         "ref": "main",
         "path": "plugins/javascript-typescript/skills/javascript-testing-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5148,8 +5244,8 @@
         "ref": "main",
         "path": "plugins/kubernetes-operations/skills/k8s-manifest-generator"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5164,8 +5260,8 @@
         "ref": "main",
         "path": "plugins/kubernetes-operations/skills/k8s-security-policies"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5180,8 +5276,8 @@
         "ref": "main",
         "path": "plugins/business-analytics/skills/kpi-dashboard-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5196,8 +5292,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/langchain-architecture"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5212,8 +5308,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/linkerd-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5228,8 +5324,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/llm-evaluation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5244,8 +5340,8 @@
         "ref": "main",
         "path": "plugins/startup-business-analyst/skills/market-sizing-analysis"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5260,8 +5356,8 @@
         "ref": "main",
         "path": "plugins/reverse-engineering/skills/memory-forensics"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5276,8 +5372,8 @@
         "ref": "main",
         "path": "plugins/systems-programming/skills/memory-safety-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5292,8 +5388,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/microservices-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5308,8 +5404,8 @@
         "ref": "main",
         "path": "plugins/machine-learning-ops/skills/ml-pipeline-workflow"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5324,8 +5420,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/mobile-android-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5340,8 +5436,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/mobile-ios-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5356,8 +5452,8 @@
         "ref": "main",
         "path": "plugins/javascript-typescript/skills/modern-javascript-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5372,8 +5468,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/monorepo-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5388,8 +5484,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/mtls-configuration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5404,8 +5500,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/multi-cloud-architecture"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5420,8 +5516,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/multi-reviewer-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5436,8 +5532,8 @@
         "ref": "main",
         "path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5452,8 +5548,8 @@
         "ref": "main",
         "path": "plugins/blockchain-web3/skills/nft-standards"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5468,8 +5564,8 @@
         "ref": "main",
         "path": "plugins/javascript-typescript/skills/nodejs-backend-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5484,8 +5580,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/nx-workspace-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5500,8 +5596,8 @@
         "ref": "main",
         "path": "plugins/incident-response/skills/on-call-handoff-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5516,8 +5612,8 @@
         "ref": "main",
         "path": "plugins/documentation-generation/skills/openapi-spec-generation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5532,8 +5628,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/parallel-debugging"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5548,8 +5644,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/parallel-feature-development"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5564,8 +5660,8 @@
         "ref": "main",
         "path": "plugins/payment-processing/skills/paypal-integration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5580,8 +5676,8 @@
         "ref": "main",
         "path": "plugins/payment-processing/skills/pci-compliance"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5596,8 +5692,8 @@
         "ref": "main",
         "path": "plugins/database-design/skills/postgresql"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5612,8 +5708,8 @@
         "ref": "main",
         "path": "plugins/incident-response/skills/postmortem-writing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5628,8 +5724,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/projection-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5644,8 +5740,8 @@
         "ref": "main",
         "path": "plugins/observability-monitoring/skills/prometheus-configuration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5660,8 +5756,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/prompt-engineering-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5676,8 +5772,8 @@
         "ref": "main",
         "path": "plugins/protect-mcp/skills/protect-mcp-setup"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5692,8 +5788,8 @@
         "ref": "main",
         "path": "plugins/reverse-engineering/skills/protocol-reverse-engineering"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5708,8 +5804,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-anti-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5724,8 +5820,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-background-jobs"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5740,8 +5836,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-code-style"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5756,8 +5852,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-configuration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5772,8 +5868,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-design-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5788,8 +5884,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-error-handling"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5804,8 +5900,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-observability"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5820,8 +5916,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-packaging"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5836,8 +5932,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-performance-optimization"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5852,8 +5948,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-project-structure"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5868,8 +5964,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-resilience"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5884,8 +5980,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-resource-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5900,8 +5996,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-testing-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5916,8 +6012,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/python-type-safety"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5932,8 +6028,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/rag-implementation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5948,8 +6044,8 @@
         "ref": "main",
         "path": "plugins/framework-migration/skills/react-modernization"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5964,8 +6060,8 @@
         "ref": "main",
         "path": "plugins/frontend-mobile-development/skills/react-native-architecture"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5980,8 +6076,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/react-native-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -5996,8 +6092,8 @@
         "ref": "main",
         "path": "plugins/frontend-mobile-development/skills/react-state-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6012,8 +6108,8 @@
         "ref": "main",
         "path": "plugins/machine-learning-ops/skills/recsys-pipeline-architect"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6028,8 +6124,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/responsive-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6044,8 +6140,8 @@
         "ref": "main",
         "path": "plugins/review-agent-governance/skills/review-agent-setup"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6060,8 +6156,8 @@
         "ref": "main",
         "path": "plugins/quantitative-trading/skills/risk-metrics-calculation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6076,8 +6172,8 @@
         "ref": "main",
         "path": "plugins/systems-programming/skills/rust-async-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6092,8 +6188,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/saga-orchestration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6108,8 +6204,8 @@
         "ref": "main",
         "path": "plugins/security-scanning/skills/sast-configuration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6124,8 +6220,8 @@
         "ref": "main",
         "path": "plugins/ship-mate/skills/scan"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6140,8 +6236,8 @@
         "ref": "main",
         "path": "plugins/accessibility-compliance/skills/screen-reader-testing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6156,8 +6252,8 @@
         "ref": "main",
         "path": "plugins/cicd-automation/skills/secrets-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6172,8 +6268,8 @@
         "ref": "main",
         "path": "plugins/security-scanning/skills/security-requirement-extraction"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6188,8 +6284,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/service-mesh-observability"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6204,8 +6300,8 @@
         "ref": "main",
         "path": "plugins/shell-scripting/skills/shellcheck-configuration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6220,8 +6316,8 @@
         "ref": "main",
         "path": "plugins/signed-audit-trails/skills/signed-audit-trails-recipe"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6236,8 +6332,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/similarity-search-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6252,8 +6348,8 @@
         "ref": "main",
         "path": "plugins/observability-monitoring/skills/slo-implementation"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6268,8 +6364,8 @@
         "ref": "main",
         "path": "plugins/social-publishing/skills/social-publishing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6284,8 +6380,8 @@
         "ref": "main",
         "path": "plugins/blockchain-web3/skills/solidity-security"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6300,8 +6396,8 @@
         "ref": "main",
         "path": "plugins/data-engineering/skills/spark-optimization"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6316,8 +6412,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/sql-optimization-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6332,8 +6428,8 @@
         "ref": "main",
         "path": "plugins/startup-business-analyst/skills/startup-financial-modeling"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6348,8 +6444,8 @@
         "ref": "main",
         "path": "plugins/startup-business-analyst/skills/startup-metrics-framework"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6364,8 +6460,8 @@
         "ref": "main",
         "path": "plugins/security-scanning/skills/stride-analysis-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6380,8 +6476,8 @@
         "ref": "main",
         "path": "plugins/payment-processing/skills/stripe-integration"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6396,8 +6492,8 @@
         "ref": "main",
         "path": "plugins/frontend-mobile-development/skills/tailwind-design-system"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6412,8 +6508,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/task-coordination-strategies"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6428,8 +6524,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/team-communication-protocols"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6444,8 +6540,8 @@
         "ref": "main",
         "path": "plugins/startup-business-analyst/skills/team-composition-analysis"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6460,8 +6556,8 @@
         "ref": "main",
         "path": "plugins/agent-teams/skills/team-composition-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6476,8 +6572,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/temporal-python-testing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6492,8 +6588,8 @@
         "ref": "main",
         "path": "plugins/cloud-infrastructure/skills/terraform-module-library"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6508,8 +6604,8 @@
         "ref": "main",
         "path": "plugins/security-scanning/skills/threat-mitigation-mapping"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6524,8 +6620,8 @@
         "ref": "main",
         "path": "plugins/conductor/skills/track-management"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6540,8 +6636,8 @@
         "ref": "main",
         "path": "plugins/developer-essentials/skills/turborepo-caching"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6556,8 +6652,8 @@
         "ref": "main",
         "path": "plugins/javascript-typescript/skills/typescript-advanced-types"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6572,8 +6668,8 @@
         "ref": "main",
         "path": "plugins/game-development/skills/unity-ecs-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6588,8 +6684,8 @@
         "ref": "main",
         "path": "plugins/python-development/skills/uv-package-manager"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6604,8 +6700,8 @@
         "ref": "main",
         "path": "plugins/llm-application-dev/skills/vector-index-tuning"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6620,8 +6716,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/visual-design-foundations"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6636,8 +6732,8 @@
         "ref": "main",
         "path": "plugins/accessibility-compliance/skills/wcag-audit-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6652,8 +6748,8 @@
         "ref": "main",
         "path": "plugins/ui-design/skills/web-component-design"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6668,8 +6764,8 @@
         "ref": "main",
         "path": "plugins/blockchain-web3/skills/web3-testing"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6684,8 +6780,8 @@
         "ref": "main",
         "path": "plugins/backend-development/skills/workflow-orchestration-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     },
@@ -6700,8 +6796,8 @@
         "ref": "main",
         "path": "plugins/conductor/skills/workflow-patterns"
       },
-      "stars": 36782,
-      "updatedAt": "2026-06-15T01:09:29Z",
+      "stars": 36924,
+      "updatedAt": "2026-06-17T01:31:09Z",
       "provenance": "curated",
       "sourceId": "wshobson-agents"
     }
